@@ -1,0 +1,42 @@
+{
+    "name": "veresiye/fuel-credit-tracking",
+    "description": "AI-Powered Fuel Credit Tracking System with Google Gemini - Modern, responsive fuel credit management system built with PHP 8+, MySQL, Bootstrap 5",
+    "type": "project",
+    "keywords": [
+        "fuel-tracking",
+        "credit-management",
+        "receipt-analysis",
+        "ai-integration",
+        "google-gemini",
+        "php",
+        "mysql",
+        "bootstrap"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Fuel Credit Tracking System",
+            "email": "admin@veresiye.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "phpoffice/phpspreadsheet": "^1.29"
+    },
+    "autoload": {
+        "psr-4": {
+            "Veresiye\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts": {
+        "post-install-cmd": [
+            "php -r \"if (!is_dir('uploads/fisler')) { mkdir('uploads/fisler', 0777, true); }\""
+        ]
+    }
+}

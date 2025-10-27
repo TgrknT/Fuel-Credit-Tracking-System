@@ -1,0 +1,58 @@
+# Dependencies
+/vendor/
+composer.lock
+
+# Uploads
+/uploads/fisler/*
+!/uploads/fisler/.gitkeep
+
+# Configuration (contains API keys)
+/config/db.php
+/config/gemini.php
+
+# Logs
+*.log
+error.log
+access.log
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/
+/cache/
+
+# Backup files
+*.bak
+*.backup
+*.sql
+backup/
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Test files
+tests/
+/test/
+*.test.php
+
+# Documentation (local)
+docs/
+
+# OS files
+Thumbs.db
+desktop.ini
+
